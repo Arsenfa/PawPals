@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PawMart adalah pet shop lengkap untuk makanan, grooming, mainan, dan kebutuhan hewan kesayangan Anda.">
+  <title>PawMart | Pet Shop Ceria untuk Sahabat Berbulu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="PawMart beranda">
+        <span class="brand-mark" aria-hidden="true">🐾</span>
+        <span>PawMart</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-controls="nav-menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#categories">Kategori</a></li>
+        <li><a href="#products">Produk</a></li>
+        <li><a href="#services">Layanan</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Modern pet commerce for happy pets</p>
+          <h1>Belanja kebutuhan pet lebih mudah di PawMart.</h1>
+          <p class="hero-text">Kurasi makanan premium, snack sehat, mainan, grooming, dan perlengkapan harian untuk kucing, anjing, burung, ikan, dan hewan kecil — siap dibantu lewat WhatsApp.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#products">Belanja Produk</a>
+            <a class="button button-secondary whatsapp-link" href="#" data-message="Halo PawMart, saya ingin konsultasi kebutuhan hewan peliharaan." target="_blank" rel="noopener">Chat WhatsApp</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Keunggulan PawMart">
+            <li><span aria-hidden="true">✓</span> Produk Original</li>
+            <li><span aria-hidden="true">✓</span> Delivery Tersedia</li>
+            <li><span aria-hidden="true">✓</span> Grooming Tersedia</li>
+            <li><span aria-hidden="true">✓</span> Konsultasi Gratis</li>
+          </ul>
+        </div>
+        <div class="hero-image-card">
+          <img src="assets/hero-pets.png" width="720" height="520" alt="Ilustrasi kucing, anjing, burung, dan ikan ceria di PawMart">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories" aria-labelledby="categories-title">
+      <div class="container">
+        <p class="eyebrow">Kategori favorit</p>
+        <h2 id="categories-title">Belanja sesuai sahabat kecilmu</h2>
+        <div class="category-grid">
+          <article class="category-card"><span aria-hidden="true">🐱</span><h3>Kucing</h3><p>Makanan, pasir, vitamin, dan mainan kucing.</p></article>
+          <article class="category-card"><span aria-hidden="true">🐶</span><h3>Anjing</h3><p>Dry food, leash, shampoo, dan snack latihan.</p></article>
+          <article class="category-card"><span aria-hidden="true">🐦</span><h3>Burung</h3><p>Pakan bijian, sangkar, vitamin, dan aksesoris.</p></article>
+          <article class="category-card"><span aria-hidden="true">🐠</span><h3>Ikan</h3><p>Pakan, filter, dekorasi akuarium, dan perawatan air.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Produk unggulan</p>
+            <h2 id="products-title">Cari produk terbaik PawMart</h2>
+          </div>
+          <p>Search dan filter kategori bekerja bersamaan untuk menemukan produk paling pas.</p>
+        </div>
+
+        <form class="product-toolbar" role="search" aria-label="Cari dan filter produk PawMart">
+          <div class="field">
+            <label for="product-search">Search produk</label>
+            <input id="product-search" type="search" placeholder="Cari makanan, mainan, grooming..." autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="category-filter">Filter kategori</label>
+            <select id="category-filter">
+              <option value="all">Semua kategori</option>
+              <option value="kucing">Kucing</option>
+              <option value="anjing">Anjing</option>
+              <option value="burung">Burung</option>
+              <option value="ikan">Ikan</option>
+              <option value="grooming">Grooming</option>
+            </select>
+          </div>
+        </form>
+
+        <p class="result-summary" id="result-summary" aria-live="polite"></p>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>Tidak ada produk yang cocok. Coba kata kunci atau kategori lain.</p>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <p class="eyebrow">Layanan pet shop</p>
+        <h2 id="services-title">Kami bantu perawatan harian hewanmu</h2>
+        <div class="service-grid">
+          <article><h3>Grooming sehat</h3><p>Mandi, blow dry, potong kuku, dan ear cleaning dengan jadwal fleksibel.</p></article>
+          <article><h3>Konsultasi nutrisi</h3><p>Rekomendasi makanan sesuai usia, ras, alergi, dan aktivitas hewan.</p></article>
+          <article><h3>Delivery lokal</h3><p>Pesanan kebutuhan rutin bisa dikirim cepat untuk area sekitar toko.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo" aria-labelledby="promo-title">
+      <div class="container promo-card">
+        <div>
+          <p class="eyebrow">Promo minggu ini</p>
+          <h2 id="promo-title">Diskon 15% paket makanan + snack</h2>
+          <p>Gunakan kode <strong>PAWHEMAT</strong> saat order via WhatsApp untuk paket pilihan kucing dan anjing.</p>
+        </div>
+        <a class="button button-primary whatsapp-link" href="#" data-message="Halo PawMart, saya ingin klaim promo PAWHEMAT untuk paket makanan + snack." target="_blank" rel="noopener">Klaim Promo</a>
+      </div>
+    </section>
+
+    <section class="section" id="tips" aria-labelledby="tips-title">
+      <div class="container">
+        <p class="eyebrow">Tips perawatan</p>
+        <h2 id="tips-title">Panduan singkat agar hewan tetap happy</h2>
+        <div class="tips-grid">
+          <article><h3>Jaga jadwal makan</h3><p>Pilih porsi sesuai berat badan dan hindari mengganti makanan terlalu cepat.</p></article>
+          <article><h3>Rutin grooming</h3><p>Sisir bulu, potong kuku, dan bersihkan telinga untuk mencegah iritasi.</p></article>
+          <article><h3>Aktif bermain</h3><p>Berikan mainan interaktif agar hewan tidak bosan dan tetap bergerak.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <p class="eyebrow">Testimoni</p>
+        <h2 id="testimonials-title">Cerita pelanggan PawMart</h2>
+        <div class="testimonial-grid">
+          <blockquote><p>“Order pasir dan dry food selalu cepat. Adminnya bantu pilih produk buat kucing sensitif.”</p><cite>— Rani, owner Mochi</cite></blockquote>
+          <blockquote><p>“Grooming anjing saya rapi dan wangi. Booking lewat WhatsApp gampang banget.”</p><cite>— Dimas, owner Milo</cite></blockquote>
+          <blockquote><p>“Produk ikan lengkap, stafnya jelasin cara rawat air akuarium dengan sabar.”</p><cite>— Sinta, aquascaper pemula</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Kontak dan lokasi</p>
+          <h2 id="contact-title">Mampir atau chat PawMart</h2>
+          <p>Jl. Ceria Hewan No. 12, Bandung<br>Buka setiap hari 09.00–21.00 WIB</p>
+          <ul class="contact-list">
+            <li><strong>WhatsApp:</strong> <a class="whatsapp-link" href="#" data-message="Halo PawMart, saya ingin bertanya tentang produk dan layanan." target="_blank" rel="noopener">+62 812-3456-7890</a></li>
+            <li><strong>Email:</strong> halo@pawmart.local</li>
+          </ul>
+        </div>
+        <div class="map-card" role="img" aria-label="Placeholder peta lokasi PawMart di Jalan Ceria Hewan Bandung">
+          <span aria-hidden="true">📍</span>
+          <p>PawMart Bandung<br><small>Area layanan delivery lokal</small></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>PawMart</strong><p>Pet shop ceria untuk kebutuhan sahabat berbulu, bersirip, dan bersayap.</p></div>
+      <nav aria-label="Navigasi footer"><a href="#home">Beranda</a><a href="#products">Produk</a><a href="#contact">Kontak</a></nav>
+      <p>© 2026 PawMart. Dibuat dengan HTML, CSS, dan Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp whatsapp-link" href="#" data-message="Halo PawMart, saya ingin order produk." target="_blank" rel="noopener" aria-label="Order PawMart via WhatsApp">💬 Order</a>
+  <script src="script.js"></script>
+</body>
+</html>
