@@ -1,27 +1,15 @@
-# PawMart
+# PawPals · PawMart storefront
 
-Static website pet shop PawMart yang dibuat hanya dengan HTML, CSS, dan Vanilla JavaScript.
+PawMart is a responsive pet shop storefront built with semantic HTML, CSS, and vanilla JavaScript. Visitors can browse by pet category, search the product catalog, and open an order inquiry in WhatsApp.
 
-## Cara preview
+## Preview locally
 
-Buka langsung file berikut di browser:
-
-```text
-/home/fanlly/PORTOFOLIO/PawPals/index.html
-```
-
-Atau jalankan local server sederhana:
+Open [`index.html`](index.html) directly, or serve the project with Python 3.
 
 ```bash
-python3 -m http.server 4173 --directory /home/fanlly/PORTOFOLIO/PawPals
+git clone https://github.com/Arsenfa/PawPals.git
+cd PawPals
+python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-Lalu buka:
-
-```text
-http://127.0.0.1:4173/index.html
-```
-
-## Catatan
-
-Nomor WhatsApp dapat diganti dari satu constant `WHATSAPP_NUMBER` di `script.js`.
+Open [localhost:4173](http://127.0.0.1:4173/). The project has no install or build step. See the [design notes](DESIGN.md) for visual and accessibility guidelines.
